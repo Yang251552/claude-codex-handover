@@ -1,3 +1,6 @@
+> **Moved / 已迁移**: this project now lives at [yangchenghan2515/claude-handover](https://github.com/yangchenghan2515/claude-handover). This repository is archived and no longer updated.
+> 本项目已迁移到 [yangchenghan2515/claude-handover](https://github.com/yangchenghan2515/claude-handover)。本仓库已归档，不再更新。
+
 # claude-codex-handover
 
 Cross-tool session handover for Claude Code and Codex CLI.
